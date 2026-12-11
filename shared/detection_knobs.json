@@ -1,0 +1,87 @@
+{
+  "version": 3,
+  "detection_interval_s": 45,
+  "windows_min": [15, 60],
+  "min_tx_for_scoring": 3,
+  "min_population": 8,
+  "exclude_kinds": ["merchant"],
+  "gdi": {
+    "shrinkage_alpha": 0.1,
+    "variance_floor": 1e-6,
+    "mahalanobis_clip": 12,
+    "gdi_min": 0.5,
+    "gdi_max": 5.0
+  },
+  "ring": {
+    "louvain_resolution": 2.0,
+    "louvain_seed": 42,
+    "min_size": 4,
+    "alert_threshold": 2.0,
+    "w_hub": 0.45,
+    "w_external": 0.3,
+    "w_recent": 0.15,
+    "external_cap": 0.5,
+    "recent_account_days": 30
+  },
+  "fusion": {
+    "w_gdi": 0.5,
+    "w_ring": 0.5,
+    "top_share": 0.05,
+    "min_gdi": 3.0,
+    "confidence_pct": 0.9,
+    "learned_weight_cap": 0.3
+  },
+  "cascade": {
+    "enabled": true,
+    "min_hub_in": 3,
+    "min_hub_out": 3,
+    "max_peripheral_tx": 2,
+    "score_factor": 0.5
+  },
+  "lifecycle": {
+    "auto_close_minutes": 120,
+    "escalate_score_rise": 0.1,
+    "suppress_after_decision_minutes": 120
+  },
+  "calibration": {
+    "every_n_cycles": 10,
+    "target_low": 0.6,
+    "target_high": 0.85,
+    "step_pp": 0.5,
+    "auto_min_pct": 2,
+    "auto_max_pct": 15,
+    "manual_min_pct": 1,
+    "manual_max_pct": 25,
+    "damping_ticks": 2,
+    "min_decisions": 10
+  },
+  "learned": {
+    "min_labels_per_class": 50,
+    "min_distinct_accounts": 5,
+    "cv_folds": 5,
+    "min_cv_auc": 0.65
+  },
+  "co_hub": {
+    "min_group": 2,
+    "max_group": 4,
+    "degree_similarity": 0.5,
+    "neighbour_jaccard": 0.3
+  },
+  "burst": {
+    "sub_window_s": 180
+  },
+  "flags": {
+    "burst_features": true,
+    "account_age_features": true,
+    "flow_through_feature": true,
+    "co_hub": false,
+    "learned_signal": false
+  },
+  "sim": {
+    "users": 800,
+    "merchants": 40,
+    "others": 20,
+    "rate_per_s": 0.7,
+    "attack_prob_per_step": 0.02
+  }
+}

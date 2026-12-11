@@ -1,0 +1,200 @@
+[
+ {
+  "id": "E4242-1",
+  "params": {
+   "n": 3,
+   "m": 11,
+   "amtLo": 26464,
+   "amtHi": 30073,
+   "fanInSpread": 318.90819914277967,
+   "gap": 2587.8605540101926,
+   "fanOutSpread": 30,
+   "retain": 0.5900354535537028,
+   "coMules": 4,
+   "dormantDays": 0,
+   "chain": 3,
+   "jitter": 0.16441503108116584,
+   "noise": 0
+  },
+  "trialSeed": 69239256,
+  "margin": -1.3529411764705883,
+  "round": 1,
+  "status": "pending_review"
+ },
+ {
+  "id": "E4242-2",
+  "params": {
+   "n": 4,
+   "m": 9,
+   "amtLo": 17457,
+   "amtHi": 19837,
+   "fanInSpread": 765.0846144924072,
+   "gap": 2896.1838993533347,
+   "fanOutSpread": 30,
+   "retain": 0.595027831100015,
+   "coMules": 4,
+   "dormantDays": 0,
+   "chain": 4,
+   "jitter": 0.12547724835355825,
+   "noise": 0
+  },
+  "trialSeed": 33998052,
+  "margin": -1.3483146067415737,
+  "round": 1,
+  "status": "pending_review"
+ },
+ {
+  "id": "E4242-3",
+  "params": {
+   "n": 4,
+   "m": 7,
+   "amtLo": 18908,
+   "amtHi": 21487,
+   "fanInSpread": 682.9827500288158,
+   "gap": 2762.8400425330974,
+   "fanOutSpread": 30,
+   "retain": 0.3832990060613462,
+   "coMules": 4,
+   "dormantDays": 0,
+   "chain": 4,
+   "jitter": 0.11126746730478894,
+   "noise": 0
+  },
+  "trialSeed": 34463770,
+  "margin": -1.3301282051282053,
+  "round": 1,
+  "status": "pending_review"
+ },
+ {
+  "id": "E4242-4",
+  "params": {
+   "n": 3,
+   "m": 5,
+   "amtLo": 25180,
+   "amtHi": 28614,
+   "fanInSpread": 30,
+   "gap": 2701.8057090411335,
+   "fanOutSpread": 30,
+   "retain": 0.3656882881637332,
+   "coMules": 4,
+   "dormantDays": 0,
+   "chain": 4,
+   "jitter": 0.18181664719581236,
+   "noise": 0
+  },
+  "trialSeed": 56919079,
+  "margin": -1.1805555555555554,
+  "round": 1,
+  "status": "pending_review"
+ },
+ {
+  "id": "E4242-5",
+  "params": {
+   "n": 3,
+   "m": 10,
+   "amtLo": 19640,
+   "amtHi": 22318,
+   "fanInSpread": 1378.5507305465144,
+   "gap": 3013.409949562841,
+   "fanOutSpread": 384.0806618135252,
+   "retain": 0.5128124866754373,
+   "coMules": 4,
+   "dormantDays": 0,
+   "chain": 4,
+   "jitter": 0.15963868578833984,
+   "noise": 0
+  },
+  "trialSeed": 1834197,
+  "margin": -1.1057692307692304,
+  "round": 1,
+  "status": "pending_review"
+ },
+ {
+  "id": "E4242-6",
+  "params": {
+   "n": 3,
+   "m": 10,
+   "amtLo": 28882,
+   "amtHi": 32821,
+   "fanInSpread": 1702.8170670732102,
+   "gap": 3094.6495332970458,
+   "fanOutSpread": 705.9854109608162,
+   "retain": 0.5198563747856916,
+   "coMules": 4,
+   "dormantDays": 37.91718433999654,
+   "chain": 4,
+   "jitter": 0.1856007325627405,
+   "noise": 0
+  },
+  "trialSeed": 98971867,
+  "margin": -0.9285714285714288,
+  "round": 1,
+  "status": "pending_review"
+ },
+ {
+  "id": "R3-E1080-1",
+  "params": {
+   "n": 4,
+   "m": 12,
+   "amtLo": 13837,
+   "amtHi": 15724,
+   "fanInSpread": 30,
+   "gap": 3221.459192276524,
+   "fanOutSpread": 1913.2999787790657,
+   "retain": 0.8076164741327463,
+   "coMules": 3,
+   "dormantDays": 87.33468166830875,
+   "chain": 4,
+   "jitter": 0.3471305623857786,
+   "noise": 0
+  },
+  "trialSeed": 43864363,
+  "margin": 0.7123655913978499,
+  "round": 3,
+  "status": "pending_review"
+ },
+ {
+  "id": "R3-E1080-2",
+  "params": {
+   "n": 3,
+   "m": 12,
+   "amtLo": 20621,
+   "amtHi": 23433,
+   "fanInSpread": 114.77582822527613,
+   "gap": 3600,
+   "fanOutSpread": 2593.5691553798492,
+   "retain": 0.6362268840878935,
+   "coMules": 4,
+   "dormantDays": 125.14389222934273,
+   "chain": 3,
+   "jitter": 0.42236349140301477,
+   "noise": 0
+  },
+  "trialSeed": 95279243,
+  "margin": 0.8055555555555554,
+  "round": 3,
+  "status": "pending_review"
+ },
+ {
+  "id": "R4-E1181-1",
+  "params": {
+   "n": 3,
+   "m": 11,
+   "amtLo": 15965,
+   "amtHi": 18142,
+   "fanInSpread": 370.1514708244541,
+   "gap": 3508.5542404046314,
+   "fanOutSpread": 2275.9639318516793,
+   "retain": 0.7227205337556474,
+   "coMules": 3,
+   "dormantDays": 129.55504925491954,
+   "chain": 4,
+   "jitter": 0.4709783033689985,
+   "noise": 0
+  },
+  "trialSeed": 97355514,
+  "margin": 0.7471264367816093,
+  "round": 4,
+  "status": "pending_review"
+ }
+]

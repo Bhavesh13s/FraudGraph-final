@@ -1,0 +1,312 @@
+{
+ "generatedAt": "2026-12-02T15:53:33.861Z",
+ "seconds": 6.717,
+ "fuzz": {
+  "trials": 60,
+  "evasionRate": 0.1,
+  "randomRate": 0,
+  "guidedRate": 0.2,
+  "regions": [
+   {
+    "param": "n",
+    "all": [
+     3,
+     13
+    ],
+    "evaders": [
+     3,
+     4
+    ]
+   },
+   {
+    "param": "m",
+    "all": [
+     5,
+     12.100000000000001
+    ],
+    "evaders": [
+     6,
+     10.5
+    ]
+   },
+   {
+    "param": "amtHi",
+    "all": [
+     9480.1,
+     38268.6
+    ],
+    "evaders": [
+     20662,
+     31447
+    ]
+   },
+   {
+    "param": "fanInSpread",
+    "all": [
+     329.77849020260606,
+     2889.6616910864213
+    ],
+    "evaders": [
+     174.45409957138983,
+     1540.6838988098623
+    ]
+   },
+   {
+    "param": "gap",
+    "all": [
+     438.04798349393457,
+     3129.802222575055
+    ],
+    "evaders": [
+     2644.833131525663,
+     3054.0297414299434
+    ]
+   },
+   {
+    "param": "fanOutSpread",
+    "all": [
+     95.51041725868598,
+     2454.2011734145926
+    ],
+    "evaders": [
+     30,
+     545.0330363871707
+    ]
+   },
+   {
+    "param": "retain",
+    "all": [
+     0.21543682099709524,
+     0.7145787536480429
+    ],
+    "evaders": [
+     0.37449364711253974,
+     0.592531642326859
+    ]
+   },
+   {
+    "param": "coMules",
+    "all": [
+     2,
+     4
+    ],
+    "evaders": [
+     4,
+     4
+    ]
+   },
+   {
+    "param": "dormantDays",
+    "all": [
+     0,
+     151.6911350569284
+    ],
+    "evaders": [
+     0,
+     18.95859216999827
+    ]
+   },
+   {
+    "param": "chain",
+    "all": [
+     1,
+     4
+    ],
+    "evaders": [
+     3.5,
+     4
+    ]
+   },
+   {
+    "param": "jitter",
+    "all": [
+     0.09346823738887906,
+     0.5646929534897209
+    ],
+    "evaders": [
+     0.1183723578291736,
+     0.18370868987927644
+    ]
+   },
+   {
+    "param": "noise",
+    "all": [
+     0,
+     5.089270005194312
+    ],
+    "evaders": [
+     0,
+     0
+    ]
+   }
+  ],
+  "fixtures": [
+   {
+    "id": "E4242-1",
+    "params": {
+     "n": 3,
+     "m": 11,
+     "amtLo": 26464,
+     "amtHi": 30073,
+     "fanInSpread": 318.90819914277967,
+     "gap": 2587.8605540101926,
+     "fanOutSpread": 30,
+     "retain": 0.5900354535537028,
+     "coMules": 4,
+     "dormantDays": 0,
+     "chain": 3,
+     "jitter": 0.16441503108116584,
+     "noise": 0
+    },
+    "trialSeed": 69239256,
+    "margin": -1.3529411764705883,
+    "round": 1,
+    "status": "pending_review"
+   },
+   {
+    "id": "E4242-2",
+    "params": {
+     "n": 4,
+     "m": 9,
+     "amtLo": 17457,
+     "amtHi": 19837,
+     "fanInSpread": 765.0846144924072,
+     "gap": 2896.1838993533347,
+     "fanOutSpread": 30,
+     "retain": 0.595027831100015,
+     "coMules": 4,
+     "dormantDays": 0,
+     "chain": 4,
+     "jitter": 0.12547724835355825,
+     "noise": 0
+    },
+    "trialSeed": 33998052,
+    "margin": -1.3483146067415737,
+    "round": 1,
+    "status": "pending_review"
+   },
+   {
+    "id": "E4242-3",
+    "params": {
+     "n": 4,
+     "m": 7,
+     "amtLo": 18908,
+     "amtHi": 21487,
+     "fanInSpread": 682.9827500288158,
+     "gap": 2762.8400425330974,
+     "fanOutSpread": 30,
+     "retain": 0.3832990060613462,
+     "coMules": 4,
+     "dormantDays": 0,
+     "chain": 4,
+     "jitter": 0.11126746730478894,
+     "noise": 0
+    },
+    "trialSeed": 34463770,
+    "margin": -1.3301282051282053,
+    "round": 1,
+    "status": "pending_review"
+   },
+   {
+    "id": "E4242-4",
+    "params": {
+     "n": 3,
+     "m": 5,
+     "amtLo": 25180,
+     "amtHi": 28614,
+     "fanInSpread": 30,
+     "gap": 2701.8057090411335,
+     "fanOutSpread": 30,
+     "retain": 0.3656882881637332,
+     "coMules": 4,
+     "dormantDays": 0,
+     "chain": 4,
+     "jitter": 0.18181664719581236,
+     "noise": 0
+    },
+    "trialSeed": 56919079,
+    "margin": -1.1805555555555554,
+    "round": 1,
+    "status": "pending_review"
+   },
+   {
+    "id": "E4242-5",
+    "params": {
+     "n": 3,
+     "m": 10,
+     "amtLo": 19640,
+     "amtHi": 22318,
+     "fanInSpread": 1378.5507305465144,
+     "gap": 3013.409949562841,
+     "fanOutSpread": 384.0806618135252,
+     "retain": 0.5128124866754373,
+     "coMules": 4,
+     "dormantDays": 0,
+     "chain": 4,
+     "jitter": 0.15963868578833984,
+     "noise": 0
+    },
+    "trialSeed": 1834197,
+    "margin": -1.1057692307692304,
+    "round": 1,
+    "status": "pending_review"
+   },
+   {
+    "id": "E4242-6",
+    "params": {
+     "n": 3,
+     "m": 10,
+     "amtLo": 28882,
+     "amtHi": 32821,
+     "fanInSpread": 1702.8170670732102,
+     "gap": 3094.6495332970458,
+     "fanOutSpread": 705.9854109608162,
+     "retain": 0.5198563747856916,
+     "coMules": 4,
+     "dormantDays": 37.91718433999654,
+     "chain": 4,
+     "jitter": 0.1856007325627405,
+     "noise": 0
+    },
+    "trialSeed": 98971867,
+    "margin": -0.9285714285714288,
+    "round": 1,
+    "status": "pending_review"
+   }
+  ],
+  "evaders": 6
+ },
+ "selfPlay": {
+  "rounds": [
+   {
+    "round": 1,
+    "evasionRate": 0,
+    "evaders": 0,
+    "trials": 20,
+    "newFixtures": 0
+   },
+   {
+    "round": 2,
+    "evasionRate": 0,
+    "evaders": 0,
+    "trials": 20,
+    "newFixtures": 0
+   },
+   {
+    "round": 3,
+    "evasionRate": 0.1,
+    "evaders": 2,
+    "trials": 20,
+    "newFixtures": 2
+   },
+   {
+    "round": 4,
+    "evasionRate": 0.05,
+    "evaders": 1,
+    "trials": 20,
+    "newFixtures": 1
+   }
+  ],
+  "note": "Detector is held fixed across rounds. The attacker keeps a memory of earlier evasions. Rising evasion rate means the attacker is learning, not that the detector degraded."
+ }
+}
